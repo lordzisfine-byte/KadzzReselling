@@ -1,0 +1,56 @@
+{
+  "products": [
+    {
+      "id": 3,
+      "name": "LIMITED EDITION JACKET",
+      "price": 189.99,
+      "salePrice": 129.99,
+      "isOnSale": true,
+      "category": "all-items",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "soldOutSizes": [
+        "S",
+        "M"
+      ],
+      "options": {},
+      "description": "🚚 Free shipping over £50! ✨ Limited edition jacket. 🔄 30-day returns. 📦 Fast delivery. 🎨 Exclusive design.",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop"
+      ],
+      "stock": 0,
+      "soldOut": true,
+      "createdAt": "2025-12-05T15:40:44.101Z",
+      "updatedAt": "2025-12-05T15:40:44.101Z"
+    }
+  ],
+  "orders": [],
+  "cart": [],
+  "contactMessages": [],
+  "chatBotConfig": {
+    "enabled": true,
+    "name": "Kadzz Assistant",
+    "welcomeMessage": "Hello! I'm your Kadzz Resell assistant. How can I help you today?",
+    "responses": {
+      "shipping": "We offer 3-4 day shipping in the UK and international shipping is available. Free shipping on orders over £100!",
+      "returns": "We have a 30-day return policy. Items must be in original condition with all tags attached.",
+      "payment": "We accept PayPal, credit/debit cards, and other secure payment methods.",
+      "contact": "You can contact us through our contact form or join our Discord server for direct support.",
+      "discord": "Join our Discord community: https://discord.gg/GRT6MUT5Pu",
+      "tiktok": "Follow us on TikTok: https://www.tiktok.com/@kadzzresells",
+      "stock": "Check the product page for current stock levels. Limited quantities available!",
+      "order": "You can track your order in your account or contact us for order updates."
+    }
+  },
+  "settings": {
+    "storeName": "Kadzz Resell",
+    "currency": "GBP",
+    "shippingCost": 4.99,
+    "freeShippingThreshold": 100
+  },
+  "lastUpdated": "2025-12-05T15:41:50.084Z"
+}
